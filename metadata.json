@@ -1,0 +1,6 @@
+{
+  "name": "Soraia Mobile Commerce",
+  "description": "Complete mobile-first e-commerce shopping experience with onboarding, OTP verification, address management, catalog filtering, cart, checkout, live order tracking, and account management.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
